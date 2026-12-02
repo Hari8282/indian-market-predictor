@@ -2294,5 +2294,96 @@
     "source": "auto",
     "status": "bullish",
     "total": 10
+  },
+  "2026-12-02": {
+    "capturedAt": "2026-12-02T12:20:34.811484+05:30",
+    "indices": [
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.46,
+        "close": 60632.73,
+        "name": "Nikkei 225",
+        "prevClose": 60353.83,
+        "symbol": "^N225"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": -0.71,
+        "close": 22638.12,
+        "name": "Hang Seng",
+        "prevClose": 22800.89,
+        "symbol": "^HSI"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.52,
+        "close": 3672.75,
+        "name": "Shanghai Composite",
+        "prevClose": 3653.76,
+        "symbol": "000001.SS"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.72,
+        "close": 5348.76,
+        "name": "KOSPI",
+        "prevClose": 5310.67,
+        "symbol": "^KS11"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.88,
+        "close": 10785.4,
+        "name": "FTSE 100",
+        "prevClose": 10691.14,
+        "symbol": "^FTSE"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.78,
+        "close": 25558.8,
+        "name": "DAX",
+        "prevClose": 25360.52,
+        "symbol": "^GDAXI"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.76,
+        "close": 8217.69,
+        "name": "CAC 40",
+        "prevClose": 8156.1,
+        "symbol": "^FCHI"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.9,
+        "close": 7404.2,
+        "name": "S&P 500",
+        "prevClose": 7338.35,
+        "symbol": "^GSPC"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 1.38,
+        "close": 24800.05,
+        "name": "NASDAQ",
+        "prevClose": 24461.77,
+        "symbol": "^IXIC"
+      },
+      {
+        "barDate": "2026-12-02",
+        "changePct": 0.27,
+        "close": 50935.33,
+        "name": "Dow Jones",
+        "prevClose": 50798.69,
+        "symbol": "^DJI"
+      }
+    ],
+    "indicesFailed": [],
+    "late": true,
+    "positive": 9,
+    "source": "morning_snapshot_0915",
+    "status": "bullish",
+    "total": 10
   }
 }
