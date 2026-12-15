@@ -3022,5 +3022,96 @@
     "source": "morning_snapshot_0915",
     "status": "bearish",
     "total": 10
+  },
+  "2026-12-15": {
+    "capturedAt": "2026-12-15T11:00:11.776185+05:30",
+    "indices": [
+      {
+        "barDate": "2026-12-15",
+        "changePct": -0.71,
+        "close": 58260.83,
+        "name": "Nikkei 225",
+        "prevClose": 58678.83,
+        "symbol": "^N225"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -1.17,
+        "close": 22072.19,
+        "name": "Hang Seng",
+        "prevClose": 22332.37,
+        "symbol": "^HSI"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": 0.08,
+        "close": 3635.08,
+        "name": "Shanghai Composite",
+        "prevClose": 3632.13,
+        "symbol": "000001.SS"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -3.1,
+        "close": 4962.39,
+        "name": "KOSPI",
+        "prevClose": 5121.03,
+        "symbol": "^KS11"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -0.21,
+        "close": 10757.7,
+        "name": "FTSE 100",
+        "prevClose": 10780.24,
+        "symbol": "^FTSE"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": 0.34,
+        "close": 25358.32,
+        "name": "DAX",
+        "prevClose": 25271.3,
+        "symbol": "^GDAXI"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": 0.02,
+        "close": 8216.08,
+        "name": "CAC 40",
+        "prevClose": 8214.09,
+        "symbol": "^FCHI"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -1.14,
+        "close": 6984.58,
+        "name": "S&P 500",
+        "prevClose": 7065.27,
+        "symbol": "^GSPC"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -1.17,
+        "close": 23308.75,
+        "name": "NASDAQ",
+        "prevClose": 23584.28,
+        "symbol": "^IXIC"
+      },
+      {
+        "barDate": "2026-12-15",
+        "changePct": -1.01,
+        "close": 48499.55,
+        "name": "Dow Jones",
+        "prevClose": 48994.68,
+        "symbol": "^DJI"
+      }
+    ],
+    "indicesFailed": [],
+    "late": true,
+    "positive": 3,
+    "source": "morning_snapshot_0915",
+    "status": "bearish",
+    "total": 10
   }
 }
