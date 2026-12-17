@@ -3023,6 +3023,13 @@
     "status": "bearish",
     "total": 10
   },
+  "2026-12-14": {
+    "frozenAt": "2026-12-17T20:43:48.475999+05:30",
+    "positive": 1,
+    "source": "auto",
+    "status": "bearish",
+    "total": 10
+  },
   "2026-12-15": {
     "capturedAt": "2026-12-15T11:00:11.776185+05:30",
     "indices": [
@@ -3112,6 +3119,13 @@
     "positive": 3,
     "source": "morning_snapshot_0915",
     "status": "bearish",
+    "total": 10
+  },
+  "2026-12-16": {
+    "frozenAt": "2026-12-17T20:43:48.483439+05:30",
+    "positive": 4,
+    "source": "auto",
+    "status": "neutral",
     "total": 10
   }
 }
