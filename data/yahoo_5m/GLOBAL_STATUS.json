@@ -3134,5 +3134,40 @@
     "source": "auto",
     "status": "bullish",
     "total": 10
+  },
+  "2026-12-18": {
+    "frozenAt": "2026-12-27T08:55:59.378183+05:30",
+    "positive": 9,
+    "source": "auto",
+    "status": "bullish",
+    "total": 10
+  },
+  "2026-12-21": {
+    "frozenAt": "2026-12-27T08:55:59.384280+05:30",
+    "positive": 7,
+    "source": "auto",
+    "status": "bullish",
+    "total": 10
+  },
+  "2026-12-22": {
+    "frozenAt": "2026-12-27T08:55:59.476008+05:30",
+    "positive": 5,
+    "source": "auto",
+    "status": "neutral",
+    "total": 10
+  },
+  "2026-12-23": {
+    "frozenAt": "2026-12-27T08:55:59.481750+05:30",
+    "positive": 10,
+    "source": "auto",
+    "status": "bullish",
+    "total": 10
+  },
+  "2026-12-24": {
+    "frozenAt": "2026-12-27T08:55:59.486490+05:30",
+    "positive": 8,
+    "source": "auto",
+    "status": "bullish",
+    "total": 10
   }
 }
